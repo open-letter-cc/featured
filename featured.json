@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generated": "2026-11-27T12:50:11.020Z",
+  "generated": "2026-11-28T12:01:56.686Z",
   "featured": [
     {
       "id": "servo",
       "title": "servo",
       "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
       "repo": "https://github.com/open-letter-cc/servo",
-      "commit": "56c1568527e45cbd90680bbf6ff831429222c95d",
+      "commit": "1814c24744b19acdea92e747e70da953f421bd69",
       "homepage": "https://servo.org",
       "stars": 0,
-      "updated": "2026-11-27T00:52:48Z",
+      "updated": "2026-11-27T16:52:21Z",
       "statements": []
     },
     {
@@ -18,9 +18,9 @@
       "title": "motor-controller",
       "description": "A generic, reusable WebView abstraction seam that lets any Rust desktop application embed Servo behind a strongly typed, engine-agnostic interface.",
       "repo": "https://github.com/open-letter-cc/motor-controller",
-      "commit": "3e42de04e1259c115694a00ee92cee305281393d",
+      "commit": "d53e8353e861886d603a7a7dee29004be9d53bf2",
       "stars": 0,
-      "updated": "2026-11-26T23:26:21Z",
+      "updated": "2026-11-27T15:41:55Z",
       "statements": []
     },
     {
