@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generated": "2026-12-21T10:56:36.122Z",
+  "generated": "2026-12-22T10:32:09.863Z",
   "featured": [
     {
       "id": "servo",
       "title": "servo",
       "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
       "repo": "https://github.com/open-letter-cc/servo",
-      "commit": "a4b249c12978a6146ffe2c7da9ca067b7d99d8c9",
+      "commit": "f88ec723d30db8878502ebcf106095d7c1c4aad1",
       "homepage": "https://servo.org",
       "stars": 0,
-      "updated": "2026-12-20T16:10:40Z",
+      "updated": "2026-12-22T05:08:16Z",
       "statements": []
     },
     {
