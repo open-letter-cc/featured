@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-26T10:23:11.777Z",
+  "generated": "2026-12-27T10:32:58.534Z",
   "featured": [
     {
       "id": "servo",
@@ -10,7 +10,7 @@
       "commit": "601d6aef29faab2faf6e618b8b61e1e9d83aff83",
       "homepage": "https://servo.org",
       "stars": 0,
-      "updated": "2026-12-24T03:49:16Z",
+      "updated": "2026-12-26T17:50:50Z",
       "statements": []
     },
     {
